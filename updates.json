@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "version": "2026-12-01-sample",
+  "notice": {
+    "id": "sample-welcome",
+    "title": "Online updates are working",
+    "text": "This is a sample announcement from the AgriReview update file. Rence can use this box for PRC exam schedules, reminders and news. Always confirm dates on PRC's official pages.",
+    "url": "https://www.prc.gov.ph/",
+    "examDate": null,
+    "until": "2027-12-31"
+  },
+  "questions": [
+    {
+      "id": "2026-12-001",
+      "subject": "soil",
+      "topic": "fert",
+      "q": "Which straight fertilizer contains 46% nitrogen?",
+      "choices": ["Urea", "Ammonium sulfate", "Muriate of potash", "Complete fertilizer (14-14-14)"],
+      "answer": 0,
+      "explain": "Urea is 46-0-0, the most concentrated solid N fertilizer. Ammonium sulfate is 21-0-0 (plus 24% S), muriate of potash is 0-0-60, and complete fertilizer has 14% each of N, P2O5 and K2O."
+    },
+    {
+      "id": "2026-12-002",
+      "subject": "animal",
+      "topic": "swpo",
+      "q": "What is the gestation period of a sow?",
+      "choices": ["About 114 days", "About 150 days", "About 283 days", "About 21 days"],
+      "answer": 0,
+      "explain": "Sows farrow about 114 days after breeding (3 months, 3 weeks and 3 days). About 150 days is the goat and sheep gestation, about 283 days is the cow, and 21 days is the incubation period of chicken eggs."
+    },
+    {
+      "id": "2026-12-003",
+      "subject": "ext",
+      "topic": "adopt",
+      "q": "In Rogers' adopter categories, which group is the first 2.5% to adopt an innovation?",
+      "choices": ["Innovators", "Early adopters", "Early majority", "Laggards"],
+      "answer": 0,
+      "explain": "Rogers' categories are innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%)."
+    }
+  ],
+  "glossary": [
+    { "subject": "soil", "term": "fertilizer grade", "def": "The guaranteed minimum percentages of total N, available P2O5 and soluble K2O in a fertilizer, written as N-P-K (for example 14-14-14)." }
+  ],
+  "notes": [
+    { "subject": "soil", "topic": "fert", "text": "Fertilizer grade vs. ratio: the grade is the actual N-P2O5-K2O percentages (16-20-0), while the ratio is the simplest proportion of those numbers (4:5:0)." }
+  ],
+  "pictures": [],
+  "fixes": []
+}
